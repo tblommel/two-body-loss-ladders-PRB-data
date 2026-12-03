@@ -23,12 +23,12 @@ plt.rcParams.update(RC)
 LABEL = {"exact": "exact", "HF": "MF", "2B": "2B", "TPPX": "TPPX", "TPPX_0": r"TPPX$_0$", "mGW": r"m$GW$",
          "DSL": "DSL"}
 STYLE = {"exact": dict(color="#0b0b0b", ls="-"),
-         "HF": dict(color="#8a8984", ls=(0, (1, 1.5))),
-         "2B": dict(color="#eda100", ls=(0, (6, 2))),
-         "TPPX": dict(color="#2a78d6", ls="--"),
+         "HF": dict(color="#55544f", ls=(0, (1, 1.3))),
+         "2B": dict(color="#eda100", ls="-"),
+         "TPPX": dict(color="#2a78d6", ls=(0, (5, 2))),
          "TPPX_0": dict(color="#2a78d6", ls="-."),
          "mGW": dict(color="#6250d6", ls=(0, (3, 1, 1, 1, 1, 1))),
-         "DSL": dict(color="#eb6834", ls="-")}
+         "DSL": dict(color="#eb6834", ls=(0, (2.5, 1.5)))}
 
 
 def style(m, **kw):

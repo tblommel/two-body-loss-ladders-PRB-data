@@ -3,7 +3,7 @@ message: "If you use this software or data, please cite the paper below and this
 title: "two-body-loss-ladders: code and data for 'Ladder Resummations and Time-Linear Green's Functions for Two-Body Loss and Gain in Open Quantum Systems'"
 type: software
 license: MIT
-version: "1.0.0"
+version: "1.1.0"
 doi: "10.5281/zenodo.24125629"
 repository-code: "https://github.com/tblommel/two-body-loss-ladders-PRB-data"
 authors:

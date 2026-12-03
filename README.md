@@ -113,3 +113,7 @@ columns and units in each `data/meta.json`.
 ## Versions
 
 Every output file records the release version (`VERSION`) and the git commit of the build.
+
+- 1.1.0: figure styling for the revised manuscript. New line styles for the methods (`common/style.py`); Fig. 8
+  (`fig_impss`) gains insets with the double-occupancy-to-occupancy ratio. Code, data and quoted numbers are unchanged.
+- 1.0.0: initial release.
